@@ -1,0 +1,19 @@
+{
+  "name": "solana-oriented-theme",
+  "displayName": "Solana Oriented Theme",
+  "description": "Using Github Dark as a start, I've created specific rules for Solana oriented highlighting",
+  "version": "0.0.2",
+  "publisher": "infect3d",
+  "engines": {
+    "vscode": "^1.50.0"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Solana Oriented Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/solana-oriented-theme.json"
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+# backups
+**/*.bak-*
+
+# VSIX packages
+*.vsix
+
+# OS / editor cruft
+.DS_Store
+node_modules/
